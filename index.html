@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather API</title>
+    <link rel="stylesheet" href="./Css/all.min.css" />
+    <link rel="stylesheet" href="./Css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./Css/media.css" />
+    <link rel="stylesheet" href="./Css/stayl.css" />
+  </head>
+  <body>
+
+      <div class="loding d-none" id="loding">
+      <span class="loader"></span>
+    </div>
+
+    
+    <nav class="my-nav py-5 navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand d-flex gap-3" href="#">
+          <img width="64px" height="38px" src="./image/imgi_1_logo@2x.png" alt="logo" />
+          <div>
+            <h1 class="mb-0">weather</h1>
+            <small class="d-block"> tagline goes here </small>
+          </div>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon "></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item px-1">
+              <a class="nav-link active rounded-pill px-3 py-1" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item px-1">
+              <a class="nav-link   rounded-pill px-3 py-1" aria-current="page" href="#">News</a>
+            </li>
+            <li class="nav-item px-1">
+              <a class="nav-link  rounded-pill px-3 py-1" aria-current="page" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item px-1">
+              <a class="nav-link  rounded-pill px-3 py-1" aria-current="page" href="#">Photos</a>
+            </li>
+            <li class="nav-item px-1">
+              <a class="nav-link  rounded-pill px-3 py-1" aria-current="page" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="content-section py-5">
+
+      <div class="container position-relative ">
+
+        <input type="text" id="search" class="w-100 mx-auto d-block p-3  rounded-5" placeholder="Find Your Location"  >
+        <button class="btn btn-info text-light rounded-5 position-absolute">
+          Find
+        </button>
+      </div>
+
+    </div>
+
+    <div class="my-card container">
+      <div class="row gx-4" id="rowData">
+        
+    
+
+      </div>
+      
+    </div>
+
+
+    <footer class="sit-footer py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-8 position-relative">
+            <input type="text" id="search" class="w-100 mx-auto d-block p-3  rounded-5" placeholder="Enter Your Email To subscribe..."  >
+        <button class="btn btn-info text-light rounded-5 position-absolute">
+          Subscribe
+        </button>
+          </div>
+          <div class="col-md-3 g-3 offset-1">
+            <a href="#">
+              <i class="fa-brands fa-facebook-f fs-4"></i>
+            </a>
+            <a href="#">
+              <i class="fa-brands fa-twitter fs-4"></i>
+            </a>
+            <a href="#">
+              <i class="fa-brands fa-google-plus fs-4"></i>
+            </a>
+            <a href="#">
+              <i class="fa-brands fa-pinterest fs-4"></i>
+            </a>
+
+          </div>
+        </div>
+        <p class="my-5">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+      </div>
+
+    </footer>
+
+    <script src="./Js/bootstrap.bundle.min.js"></script>
+    <script src="./Js/main.js"></script>
+  </body>
+</html>
