@@ -3,6 +3,9 @@ body{
   color: #bfc1c8;
   font-weight: 300;
 }
+html, body {
+  overflow-x: hidden;
+}
 
 .loding  {
   position: fixed;
@@ -158,6 +161,21 @@ transition: all .3s ease;
 footer a:hover{
  background-color: #009ad8;
 color: #fff;
+}
+
+.content-section .container,
+footer .col-md-8 {
+  position: relative;
+}
+
+button {
+  position: absolute;
+  top: 9px;
+  right: 20px;
+}
+.row {
+  margin-right: 0;
+  margin-left: 0;
 }
 
 

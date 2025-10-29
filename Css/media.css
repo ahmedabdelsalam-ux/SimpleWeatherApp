@@ -1,4 +1,10 @@
 @media screen and (max-width: 640px) {
+    .sit-footer .container .btn{
+        padding: 6px 10px !important ;
+    }
+    input::placeholder{
+  font-size: 10px;
+}
 }
 @media screen and (max-width: 768px) {
 }
